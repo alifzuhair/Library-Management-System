@@ -1,0 +1,37 @@
+{
+  "ecosystem": "npm",
+  "config": {
+    "exa_search": false,
+    "brave_search": true,
+    "firecrawl": false,
+    "tavily_search": false
+  },
+  "questions": [
+    {
+      "text": "FastAPI OAuth2PasswordBearer JWT implementation guide",
+      "kind": "docs",
+      "library": "fastapi"
+    },
+    {
+      "text": "FastAPI password hashing passlib bcrypt best practices",
+      "kind": "docs",
+      "library": "passlib"
+    },
+    {
+      "text": "FastAPI Role Based Access Control RBAC dependency injection",
+      "kind": "web"
+    },
+    {
+      "text": "SQLAlchemy User and Loan relationship model for library system",
+      "kind": "web"
+    },
+    {
+      "text": "PostgreSQL handle concurrent borrowing requests double booking FastAPI",
+      "kind": "web"
+    },
+    {
+      "text": "React protected routes JWT storage localStorage vs state",
+      "kind": "web"
+    }
+  ]
+}
